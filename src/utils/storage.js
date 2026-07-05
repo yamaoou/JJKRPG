@@ -69,7 +69,7 @@ export function createBlankCharacter() {
 
     curiosidades: '', gostos: '', desgostos: '', lore: '', monetarios: '', aparencia: '',
 
-    energiaAmaldicoada: 50, hp: 50, hpMax: 100,
+    energiaAmaldicoada: 50, energiaAmaldicoadaMax: 100, hp: 50, hpMax: 100,
     forca: 0, resistencia: 0, velocidade: 0, mobilidade: 0, precisao: 0,
     controleEnergia: 0, inteligencia: 0, percepcao: 0, combateCorpoACorpo: 0,
     eficienciaTecnica: 0, refinamentoDominio: 0, carisma: 0, sanidade: 100,
