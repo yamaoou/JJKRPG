@@ -163,7 +163,7 @@ export default function CharacterSheet({ characterId, onBack }) {
       <section className="panel panel-combat">
         <h2 className="panel-title"><span className="panel-title-jp">戦闘ステータス</span> Ficha de Combate</h2>
 
-        <StatBar icon="⚡" label="Energia Amaldiçoada" value={character.energiaAmaldicoada} max={100} onChange={(v) => update('energiaAmaldicoada', v)} colorClass="bar-purple" />
+        <StatBar icon="⚡" label="Energia Amaldiçoada" value={character.energiaAmaldicoada} max={character.energiaAmaldicoadaMax || 100} onChange={(v) => update('energiaAmaldicoada', v)} onMaxChange={(v) => update('energiaAmaldicoadaMax', v)} colorClass="bar-purple" />
         <StatBar icon="❤️" label="HP" value={character.hp} max={character.hpMax} onChange={(v) => update('hp', v)} onMaxChange={(v) => update('hpMax', v)} colorClass="bar-red" />
 
         <div className="attr-grid">
